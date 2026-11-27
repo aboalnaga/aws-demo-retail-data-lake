@@ -14,3 +14,32 @@ fully serverless data lake on Amazon S3 for a retail use case.
 ## Architecture
 
 ![](architecture.svg)
+
+## Prerequisites
+
+- **Python 3**: [Download](https://www.python.org/downloads/) and install the latest version.
+- **AWS CLI v2**: [Install](https://docs.aws.amazon.com/cli/latest/userguide/getting-started-install.html) and configure with AWS credentials.  
+  `aws configure`
+- **Node.js**: [Install](https://nodejs.org/en/download) (includes `npm`).
+- [AWS CDK CLI](https://docs.aws.amazon.com/cdk/v2/guide/getting-started.html):
+  ```bash
+  npm install -g aws-cdk
+  cdk --version
+  ```
+
+## Deployment
+
+### 1. Initial Setup (Run Once)
+
+Create python the virtual environment
+```sh
+cd deploy
+python -m venv .venv
+. .venv/bin/activate
+pip install -r requirements.txt
+```
+
+Bootstrap AWS account and region
+```sh
+cdk bootstrap
+```
