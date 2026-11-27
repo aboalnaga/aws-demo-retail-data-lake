@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# CDK
+cdk.out/
+.node/
+node_modules/
+
+# IDE
+.idea/
+.vscode/
+
+# AWS credentials and local configuration
+.aws/
+.env
+.env.*
+!*.env.example
+
+# Generated data
+*.parquet
+*.csv
+*.gz
+
+# OS
+.DS_Store
+Thumbs.db
