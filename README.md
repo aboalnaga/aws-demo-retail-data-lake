@@ -10,3 +10,7 @@ fully serverless data lake on Amazon S3 for a retail use case.
 4. AWS Glue curated-zone crawler updates the Data Catalog.
 5. Amazon Athena queries curated-zone and stores results to aggregated-zone.
 6. Amazon QuickSight visualizes KPIs in an executive dashboard with SPICE caching.
+
+## Architecture
+
+![](architecture.svg)
